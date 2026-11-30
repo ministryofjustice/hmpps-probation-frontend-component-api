@@ -26,11 +26,11 @@ Markdown under `content/` is rendered as GOV.UK-styled pages (index, cookies, pr
 
 `make dev-up` starts:
 
-- **app** — this Express/Nunjucks service (default `http://localhost:3001`)
-- **hmpps-auth** and **hmpps-auth-proxy** — login and token issuance
-- **redis** — session store and template cache
-- **delius** — WireMock stubs used by Auth in local/dev
-- **editor** — [Flatnotes](https://github.com/dullage/flatnotes) CMS bound to the `content/` folder
+- **app** - this Express/Nunjucks service (default `http://localhost:3001`)
+- **hmpps-auth** and **hmpps-auth-proxy** - login and token issuance
+- **redis** - session store and template cache
+- **delius** - WireMock stubs used by Auth in `local/dev`
+- **editor** - [Flatnotes](https://github.com/dullage/flatnotes) CMS bound to the `content/` folder
 
 The NPM package (or a consuming app) calls `/api/components`. Browsers hitting this service for preview or policy pages go through HMPPS Auth like any other probation UI.
 
@@ -110,11 +110,11 @@ Notes:
 
 You can also edit `content/**/*.md` in the IDE; that is the same files the CMS writes.
 
-## Use the components in another app
+## Using the components in another app
 
-Preferred: [@ministryofjustice/hmpps-probation-frontend-components](https://www.npmjs.com/package/@ministryofjustice/hmpps-probation-frontend-components). See [readme/incorporating.md](readme/incorporating.md).
+The preferred method to install the library is via this npm package: [@ministryofjustice/hmpps-probation-frontend-components](https://www.npmjs.com/package/@ministryofjustice/hmpps-probation-frontend-components). See [readme/incorporating.md](readme/incorporating.md).
 
-If you cannot use the package, see [readme/incorporating_manually.md](readme/incorporating_manually.md). Discuss in `#moj-design-system-support` on Slack first.
+If you cannot use the package, see [readme/incorporating_manually.md](readme/incorporating_manually.md). For further support please message us in this Slack channel `#moj-design-system-support`.
 
 Hosted Swagger:
 
