@@ -24,7 +24,7 @@ permissions:
 jobs:
   helm_lint:
     name: helm lint
-    uses: ministryofjustice/hmpps-github-actions/.github/workflows/test_helm_lint.yml@b9374f6f9203795af3cc3f2246c5019680e4464d # v2
+    uses: ministryofjustice/hmpps-github-actions/.github/workflows/test_helm_lint.yml@28bcb88837eda3bb09ecc69bb771d653adef7b7d # v2
     secrets: inherit
     with:
       environment: ${{ inputs.environment }}
