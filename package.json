@@ -157,7 +157,7 @@
     "chokidar": "^3.6.0",
     "concurrently": "^9.2.5",
     "cypress": "^15.16.0",
-    "cypress-multi-reporters": "^2.0.5",
+    "cypress-multi-reporters": "^2.1.0",
     "esbuild": "^0.28.1",
     "esbuild-plugin-clean": "^1.0.1",
     "esbuild-plugin-copy": "^2.1.1",
