@@ -32,7 +32,7 @@ jobs:
     name: Deploy to environment
     needs:
       - helm_lint
-    uses: ministryofjustice/hmpps-github-actions/.github/workflows/deploy_env.yml@774c313a71b01af652d0836cd7dd87ec52d1a5de # v2
+    uses: ministryofjustice/hmpps-github-actions/.github/workflows/deploy_env.yml@7ad2baf9691297bf1052df0d33d65fdd01165ebf # v2
     secrets: inherit
     with:
       environment: ${{ inputs.environment }}
